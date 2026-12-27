@@ -142,10 +142,12 @@ export const contacts = [
   { name: "Family Desk", phone: "+91 90000 00001" },
 ];
 
-// ---- Livestream (link added closer to the date) ----
+
+// ---- YouTube Wedding Livestream ----
 export const livestream = {
-  url: "", // empty => shows placeholder state
-  note: "Livestream link will be added closer to the date.",
+  url: "https://www.youtube.com/live/CsEqxixCj4w?si=O8MxbqclxwEu1g33",
+  embedUrl: "https://www.youtube.com/embed/CsEqxixCj4w",
+  note: "Join us online for our wedding ceremony.",
 };
 
 // ---- Closing credits ----
